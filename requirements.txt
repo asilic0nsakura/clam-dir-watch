@@ -1,0 +1,9 @@
+argparse==1.4.0
+bcrypt==5.0.0
+cffi==2.0.0
+cryptography==46.0.3
+invoke==2.2.1
+npyscreen==4.10.5
+paramiko==4.0.0
+pycparser==2.23
+pynacl==1.6.0

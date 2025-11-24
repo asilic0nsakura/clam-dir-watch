@@ -1,0 +1,19 @@
+Idea: "Create something that uses clamav to scan new downloads to a specified directory or group of directories."
+Should be:
+  - "Portable"
+  - "Flexible"
+  - "Easy to use & configure"
+  - "Able to input multiple systems and directories."
+  - "Can run as a TUI, or as a systemd service using a config file for portability"
+Input:
+  - "Directories to watch."
+  - "any type of file"
+  - "Remote server plus the dir/file inputs"
+Config:
+  - "Config file"
+  - "CLI input"
+  - Environment variables
+CLI Input EXAMPLES:
+  # '`scanner-add -d /some/dir`' <--If local
+  # `scanner-add -n smb://0.0.0.10/someSMB$ -d some/directory` <--If networked
+# Archive download scanning is the main objective, but may be expanded to manage the whole suite of security tools on linux.

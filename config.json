@@ -1,0 +1,24 @@
+{
+  "systems": [
+    {
+      "name": "local",
+      "directories": ["/path/to/downloads", "/another/path"]
+    },
+    {
+      "name": "remote",
+      "host": "remote.example.com",
+      "username": "user",
+      "directories": ["/remote/path/to/downloads"]
+    }
+  ],
+  "clamav": {
+    "scan_options": "--recursive --bell -i"
+  },
+  "tui": {
+    "enabled": true
+  },
+  "service": {
+    "enabled": false,
+    "interval": 3600
+  }
+}
